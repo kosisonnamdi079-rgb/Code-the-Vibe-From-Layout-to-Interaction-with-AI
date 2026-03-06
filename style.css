@@ -1,0 +1,108 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#333;
+transition:0.3s;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+}
+
+#theme-toggle{
+padding:8px 16px;
+cursor:pointer;
+border:none;
+border-radius:6px;
+background:#333;
+color:white;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+border-radius:10px;
+width:250px;
+padding:15px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:transform 0.3s, box-shadow 0.3s;
+opacity:0;
+animation:fadeIn 1s forwards;
+}
+
+.card:nth-child(2){
+animation-delay:0.3s;
+}
+
+.card:nth-child(3){
+animation-delay:0.6s;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card button{
+margin-top:10px;
+padding:8px 15px;
+border:none;
+border-radius:5px;
+background:#007bff;
+color:white;
+cursor:pointer;
+}
+
+.card button:hover{
+background:#0056b3;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Dark mode */
+
+.dark{
+background:#1e1e1e;
+color:white;
+}
+
+.dark .card{
+background:#2b2b2b;
+}
+
+.dark #theme-toggle{
+background:white;
+color:black;
+}
